@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+/* Main container */
+.dashboard {
+    display: flex;
+    flex-direction: column; /* Header on top, body below */
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+/* Header */
+.dashboard-header {
+    background: linear-gradient(to right, #36393b, #787a7a);
+    color: white;
+    text-align: center;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    position: fixed;
+}
+
+.logo-project {
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+
+.logo-project img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+/* Body container */
+.dashboard-body {
+    flex: 1;
+    display: flex;
+    flex-direction: row; /* Sidebar and content side by side */
+    width: 100%;
+}
+
+/* Sidebar */
+.dashboard-sidebar {
+    background-color: #ffffff;
+    width: 15%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position:fixed;
+    top: 50px; /* Below the header */
+    left: 0;
+    overflow-y: auto; /* Scrollable if content overflows */
+}
+
+.dashboard-sidebar ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.link-tab {
+    text-decoration: none;
+    color: rgb(7, 6, 6);
+    display: block;
+    background-color: rgb(220, 217, 217);
+    width: 100%;
+    border-top: solid 1px white;
+    box-shadow: #f0f0f0 1px 1px 5px 1px;
+}
+
+.dashboard-sidebar .list-component {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    width: 100%;
+}
+
+.dashboard-sidebar .list-component li {
+    padding-left: 10px;
+}
+
+.dashboard-sidebar .list-component:hover {
+    background-color: #464343;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dashboard-sidebar .list-component.active {
+    background-color: #464343;
+    color: white;
+}
+
+/* Content */
+.dashboard-content {
+    background-color: #ffffff;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-left:15%;
+    top: 50px; /* Below the header */
+    
+}

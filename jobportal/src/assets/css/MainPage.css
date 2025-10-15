@@ -1,0 +1,151 @@
+html, body {
+  height: 100%;
+  margin: 0; /* Remove default margin */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh; /* Full viewport height */
+  width: 100%;
+}
+
+/* Header styles remain unchanged */
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 50px;
+  align-items: center;
+  background-color: #f0f0f0; /* Added background color */
+  overflow: hidden;
+}
+
+.logo-project {
+  display: flex;
+  align-items: center;
+}
+
+.logo-project img {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+
+.sign-in-logo {
+  width: 30px;
+  height: 30px;
+  margin-left: 10px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  border: none;
+  cursor: pointer;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Allows it to take up remaining space */
+  width: 100%;
+  background-color: rgb(255, 240, 245);
+  overflow: hidden; 
+}
+
+.main-content div {
+  margin: 0px;
+  height: 50px;
+}
+
+.input-with-icon {
+  box-shadow: 0 10px 19px rgba(0, 0, 0, 0.1);
+  background-image: url('/ICONS/searchicon.png'); /* Replace with your image path */
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  padding-left: 40px;
+  padding-bottom: 5px;
+  padding-top: 5px;
+  height: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  
+}
+
+.input-with-icon-location {
+  box-shadow: 0 10px 19px rgba(0, 0, 0, 0.1);
+  background-image: url('/ICONS/location.png'); /* Replace with your image path */
+  background-repeat: no-repeat;
+  background-position: 10px center; /* Adjust as needed */
+  background-size: 20px 20px; /* Adjust the size of the background image */
+  padding-left: 40px; /* Adjust based on the image size */
+  padding-bottom: 5px;
+  padding-top: 5px;
+  height: 100%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.footer {
+  background-color: #f8f9fa;
+  padding: 2px;
+  height: 50px;
+  width: 100%;
+}
+
+.footer div {
+  display: flex;
+  justify-content: space-between;
+  margin: 0px;
+  background-color: #f8f9fa;
+}
+
+.social-media {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  gap: 2px;
+}
+
+.social-media img {
+  width: 20px;
+  height: 20px;
+  margin: 0px;
+}
+
+.button {
+  background-color: #04AA6D; 
+  color: white; 
+  border: none; 
+  border-radius: 10px; /* Rounded corners */
+  padding: 10px 20px; /* Padding */
+  cursor: pointer; /* Pointer cursor on hover */
+  transition: background-color 0.3s; /* Smooth transition */
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
+
+.button:hover {
+  background-color: #0bad47; /* Darker blue on hover */
+}
+
+.blur-background {
+  filter: blur(1px);
+  pointer-events: none; /* Disable interactions */
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); 
+  z-index:999 ;
+}
